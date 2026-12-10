@@ -2,7 +2,7 @@
   "slug": "bundle-to-v1",
   "name": "Bundle to V1",
   "kind": "batch",
-  "description": "Model which multi-transaction bundles can collapse into one atomic 4 KiB transaction.",
+  "description": "Static browser tool that turns a list of steps (one per line) into a SHA-256 hashed JSON envelope with an instructions array and checks its size against Solana's 4,096-byte transaction v1 limit. It reads no real transactions and builds no instructions. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

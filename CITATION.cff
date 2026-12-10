@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "bundle-to-v1"
-abstract: "Model which multi-transaction bundles can collapse into one atomic 4 KiB transaction."
+abstract: "Static browser tool that turns a list of steps (one per line) into a SHA-256 hashed JSON envelope with an instructions array and checks its size against Solana's 4,096-byte transaction v1 limit. It reads no real transactions and builds no instructions. Runs locally."
 repository-code: "https://github.com/nirholas/bundle-to-v1"
-url: "https://three.ws"
+url: "https://nirholas.github.io/bundle-to-v1/"
 authors:
   - name: three.ws
     website: "https://three.ws"

@@ -1,6 +1,26 @@
 {
   "name": "bundle-to-v1",
   "version": "0.1.0",
+  "description": "Static browser tool that turns a list of steps (one per line) into a SHA-256 hashed JSON envelope with an instructions array and checks its size against Solana's 4,096-byte transaction v1 limit. It reads no real transactions and builds no instructions. Runs locally.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "json",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/bundle-to-v1/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/bundle-to-v1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/bundle-to-v1/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
